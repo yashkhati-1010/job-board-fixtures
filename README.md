@@ -49,4 +49,6 @@ console.log(board.detailReads); // 6
 
 This generic schema does not emulate a particular provider, network delays or a real cache. No server starts. No external requests are made.
 
-Private review draft. See REVIEW.md for licensing status.
+## License
+
+This standalone toolkit and its documentation are available under the [MIT License](LICENSE). See [the review manifest](REVIEW.md) for scope and dependencies.
